@@ -2,7 +2,9 @@
 
 Publicado en el canal @smok008: foto /457, texto /458
 (https://t.me/smok008/458), zip `mars-v1.3.zip` /459 y vídeo
-https://youtu.be/o73TDDfZtjE en /460. Sin parche v1.2→v1.3: no se
+https://youtu.be/o73TDDfZtjE en /461 como captura del juego con
+solo el enlace debajo (el /460 de enlace pelado se borró porque
+la preview no salía). Sin parche v1.2→v1.3: no se
 subió al canal (la v1.2 tampoco estaba publicada allí).
 
 ---
