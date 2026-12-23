@@ -203,7 +203,10 @@ SFML oficial usa X11/GLX; Knulli/H700 es fbdev Mali GLES2 sin X.
 ## Publicación (2026-12-23)
 - Publicado en el canal @smok008: foto /457, texto /458, zip
   `mars-v1.3.zip` /459 (76.157.793 bytes, SHA-256 de arriba) y
-  vídeo /460 (https://youtu.be/o73TDDfZtjE). Sin parche
+  vídeo https://youtu.be/o73TDDfZtjE primero en /460 como enlace
+  con preview; como la preview no salía, se rehízo en /461 como
+  captura del juego adjunta con solo el enlace debajo y se borró
+  el /460. Sin parche
   v1.2→v1.3 en el canal: no se subió y la v1.2 tampoco estaba allí.
 - Repo https://github.com/Smok8/mars-portmaster creado desde el
   pack, saneado a Smok (porter de `port.json` incluido, versión 4
