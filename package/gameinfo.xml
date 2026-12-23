@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./MARS.sh</path>
+    <name>M.A.R.S. - a ridiculous shooter</name>
+    <desc>Shooter espacial 2D con gravedad, planetas y bots: SpaceBall, DeathMatch, Team-DeathMatch, CannonKeep y Grave-Itation Pit. En español, pantalla completa 4:3 y mando directo: girar con stick o cruceta, acelerar con arriba o A, disparar RT/X, especial RB/Y, A confirmar, B volver y LB/RB cambiar de pestaña/modo en menús.</desc>
+    <releasedate>20120101T000000</releasedate>
+    <developer>Felix Lauer, Simon Schneegans y equipo M.A.R.S.</developer>
+    <publisher>Equipo M.A.R.S.</publisher>
+    <genre>Shooter</genre>
+    <players>1-4</players>
+    <image>./mars/cover.png</image>
+  </game>
+</gameList>

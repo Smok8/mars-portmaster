@@ -1,0 +1,36 @@
+{
+    "attr": {
+        "arch": [
+            "aarch64"
+        ],
+        "desc": "M.A.R.S. v1.3 (22-12-2026). Space shooter with gravity, team modes, bots and local coop, in Spanish. 4:3 arena fills the 640x480 panel, black starfield, direct gamepad: sticks/D-pad turn, up or A thrust, RT/X fire, RB/Y special, A confirm, B back, LB/RB switch tabs (game modes), Start pause. SFML shim over SDL2 plus gl4es on GLES2/Mali fbdev. Code GPL-3.0+, media CC. Confirmed on RG40XX H/Knulli (2026-12-22): LB/RB tab switching works; ROCKNIX untested.",
+        "genres": [
+            "shooter",
+            "action"
+        ],
+        "image": {
+            "covers": [
+                "cover.png"
+            ],
+            "screenshot": "screenshot.png",
+            "thumbnail": null,
+            "video": null
+        },
+        "inst": "Ready to run. Copy the zip to the PortMaster autoinstall folder.",
+        "porter": [
+            "Smok"
+        ],
+        "reqs": [],
+        "rtr": true,
+        "runtime": null,
+        "title": "M.A.R.S. - a ridiculous shooter",
+        "exp": false
+    },
+    "items": [
+        "MARS.sh",
+        "mars"
+    ],
+    "items_opt": null,
+    "name": "mars-v1.3.zip",
+    "version": 4
+}
